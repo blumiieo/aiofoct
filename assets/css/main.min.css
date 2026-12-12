@@ -1624,7 +1624,7 @@ button {
   font-size: 11px !important;
 }
 .search-result-item span {
-  font-size: 9px !important;
+  font-size: 7px !important;
 }
 .search-modal-footer span {
   font-size: 9px;
@@ -1638,6 +1638,10 @@ button {
   .brand-logo {
     font-size: 1.25rem;
   }
+
+  .search-result-item span {
+  font-size: 5px !important;
+}
 
   .hero-title {
     font-size: 37.8px;
