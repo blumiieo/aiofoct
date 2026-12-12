@@ -6,6 +6,12 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Aiofoct - Free WebP, PNG & JPG Image Converter Online</title>
 
+  <!-- Favicons -->
+  <link rel="icon" type="image/svg+xml" href="assets/images/fav/fav-icon.png" />
+  <link rel="icon" type="image/png" sizes="48x48" href="assets/images/fav/fav-icon.png" />
+  <link rel="apple-touch-icon" sizes="180x180" href="assets/images/fav/fav-icon.png" />
+  <link rel="shortcut icon" href="favicon.ico" />
+
   <!-- Google Fonts: Inter -->
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -25,18 +31,25 @@
 
 <body>
 
+  <!-- Aiofoct Preloader -->
+  <div id="aiofoctPreloader" class="aiofoct-preloader" aria-hidden="true">
+    <div class="preloader-inner">
+      <div class="preloader-ring"></div>
+      <div class="preloader-brand">aiofoct</div>
+      <div class="preloader-bar"><span></span></div>
+    </div>
+  </div>
+
   <!-- Outer Frame with Small Border Radius enclosing Nav + Hero -->
   <div class="viewport-frame">
     <!-- Ambient Backdrop Glow -->
     <div class="ambient-glow"></div>
 
-    <!-- ========================================================
-         NAVIGATION (Flush top of frame with bottom border)
-         ======================================================== -->
+    <!-- ==== NAVIGATION (Flush top of frame with bottom border)=== -->
     <nav class="nav-container" aria-label="Main Navigation">
       <!-- Logo -->
       <a href="/" class="brand-logo" aria-label="Aiofoct Home">
-        <img src="assets/images/logo/aiofoct-logo.svg" alt="Aiofoct" class="brand-logo-img" />
+        <img src="assets/images/logo/aiofoct-logo.png" alt="Aiofoct" class="brand-logo-img" />
       </a>
 
       <!-- Desktop Nav Items -->
@@ -159,10 +172,10 @@
         </li>
 
         <li class="nav-item">
-          <a href="#blog" class="nav-link">Blog</a>
+          <a href="#blog" class="nav-link">About</a>
         </li>
         <li class="nav-item">
-          <a href="#about" class="nav-link">About</a>
+          <a href="#about" class="nav-link">Blog</a>
         </li>
         <li class="nav-item">
           <a href="#contact" class="nav-link">Contact</a>
@@ -179,7 +192,7 @@
         </button>
 
         <!-- Primary CTA -->
-        <a href="#all-tools" class="btn-browse-pill">Browse tools</a>
+        <a href="tools.html" class="btn-browse-pill">Browse tools</a>
 
         <!-- Hamburger Icon for Mobile -->
         <button type="button" class="hamburger-btn" id="hamburgerBtn" aria-label="Open Mobile Menu">
@@ -190,9 +203,7 @@
       </div>
     </nav>
 
-    <!-- ========================================================
-         HERO SECTION
-         ======================================================== -->
+    <!-- === HERO SECTION === -->
     <main class="hero-section">
       <!-- Trust Indicator with 3 animated colored circles -->
       <div class="trust-pill">
@@ -223,7 +234,7 @@
 
       <!-- Hero Action Buttons -->
       <div class="cta-row">
-        <a href="#browse" class="btn-hero-dark">Browse all tools →</a>
+        <a href="tools.html" class="btn-hero-dark">Browse all tools →</a>
         <a href="#blog" class="btn-hero-light">Read the blog</a>
       </div>
 
@@ -250,15 +261,15 @@
             <!-- Action button with live interactive state -->
             <button type="button" class="btn-convert-action" id="demoConvertBtn">
               <span id="btnConvertText">Convert</span>
-              <i class="fa-solid fa-bolt" id="btnConvertIcon"></i>
+              <i class="fa-solid fa-rotate" id="btnConvertIcon"></i>
             </button>
           </div>
 
           <!-- Quick Navigation Tags -->
           <div class="quick-tags">
-            <a href="#png-to-jpg">PNG to JPG</a>
-            <a href="#jpg-to-webp">JPG to WebP</a>
-            <a href="#webp-to-png">WebP to PNG</a>
+            <a href="png-to-jpg.html">PNG to JPG</a>
+            <a href="jpg-to-webp.html">JPG to WebP</a>
+            <a href="webp-to-png.html">WebP to PNG</a>
           </div>
         </div>
       </div>
@@ -266,13 +277,13 @@
       <!-- Bottom Trust Metrics -->
       <div class="hero-footer-trust">
         <div class="trust-stat-item">
-          <span class="star">★</span> Google 3.9/5
+          <span class="star">★</span> 100% Private
         </div>
         <div class="trust-stat-item">
-          <span class="star">★</span> Trustpilot 3.8/5
+          <span class="star">★</span> Zero Server Uploads
         </div>
         <div class="trust-stat-item">
-          <span class="star">★</span> In-Browser Processing: 100% Private
+          <span class="star">★</span> Local Browser Engine
         </div>
       </div>
 
@@ -282,14 +293,15 @@
           <div class="text-center">
             <p class="tools-eyebrow">TOOLS</p>
             <h2 class="tools-heading">Pick a tool, drop a file, done</h2>
-            <p class="tools-subtitle">Six converters, one simple flow. No installs, no accounts, no catch.</p>
+            <p class="tools-subtitle">Growing library of browser tools, one simple flow. No installs, no accounts, no
+              catch.</p>
           </div>
 
           <!-- Responsive 3-Column Grid -->
           <div class="row g-2 g-md-3">
             <!-- Card 1 -->
             <div class="col-12 col-sm-6 col-lg-4">
-              <a href="#jpg-to-png" class="tool-box-card">
+              <a href="jpg-to-png.html" class="tool-box-card">
                 <h3 class="tool-box-title">JPG to PNG</h3>
                 <p class="tool-box-desc">Add transparency support without losing quality.</p>
                 <span class="tool-box-cta">Try it free &rarr;</span>
@@ -298,7 +310,7 @@
 
             <!-- Card 2 -->
             <div class="col-12 col-sm-6 col-lg-4">
-              <a href="#png-to-jpg" class="tool-box-card">
+              <a href="png-to-jpg.html" class="tool-box-card">
                 <h3 class="tool-box-title">PNG to JPG</h3>
                 <p class="tool-box-desc">Shrink file size for web and email.</p>
                 <span class="tool-box-cta">Try it free &rarr;</span>
@@ -307,7 +319,7 @@
 
             <!-- Card 3 -->
             <div class="col-12 col-sm-6 col-lg-4">
-              <a href="#jpg-to-webp" class="tool-box-card">
+              <a href="jpg-to-webp.html" class="tool-box-card">
                 <h3 class="tool-box-title">JPG to WebP</h3>
                 <p class="tool-box-desc">Cut load times with the modern web format.</p>
                 <span class="tool-box-cta">Try it free &rarr;</span>
@@ -316,7 +328,7 @@
 
             <!-- Card 4 -->
             <div class="col-12 col-sm-6 col-lg-4">
-              <a href="#webp-to-jpg" class="tool-box-card">
+              <a href="webp-to-jpg.html" class="tool-box-card">
                 <h3 class="tool-box-title">WebP to JPG</h3>
                 <p class="tool-box-desc">Get standard compatibility back in one click.</p>
                 <span class="tool-box-cta">Try it free &rarr;</span>
@@ -325,7 +337,7 @@
 
             <!-- Card 5 -->
             <div class="col-12 col-sm-6 col-lg-4">
-              <a href="#png-to-webp" class="tool-box-card">
+              <a href="png-to-webp.html" class="tool-box-card">
                 <h3 class="tool-box-title">PNG to WebP</h3>
                 <p class="tool-box-desc">Keep transparency, lose the file weight.</p>
                 <span class="tool-box-cta">Try it free &rarr;</span>
@@ -334,7 +346,7 @@
 
             <!-- Card 6 -->
             <div class="col-12 col-sm-6 col-lg-4">
-              <a href="#webp-to-png" class="tool-box-card">
+              <a href="webp-to-png.html" class="tool-box-card">
                 <h3 class="tool-box-title">WebP to PNG</h3>
                 <p class="tool-box-desc">Bring WebP images into editors that need PNG.</p>
                 <span class="tool-box-cta">Try it free &rarr;</span>
@@ -468,21 +480,22 @@
 
             <div class="reviews-badges">
               <div class="review-rating-pill">
-                <span class="platform-name">Google</span>
-                <span class="rating-stars" aria-label="4 out of 5 stars">&#9733;&#9733;&#9733;&#9733;&#9734;</span>
-                <span class="rating-score">3.9/5</span>
+                <span class="platform-name">Direct Feedback</span>
+                <span class="rating-stars" aria-hidden="true"><i class="fa-solid fa-circle-check"></i></span>
+                <span class="rating-score">Verified Users</span>
               </div>
 
-              <div class="review-rating-pill">
+              <a href="https://www.trustpilot.com/review/aiofoct.com" target="_blank" rel="nofollow noopener noreferrer"
+                class="review-rating-pill" aria-label="Read Aiofoct reviews on Trustpilot">
                 <span class="platform-name">Trustpilot</span>
                 <span class="rating-stars" aria-label="4 out of 5 stars">&#9733;&#9733;&#9733;&#9733;&#9734;</span>
                 <span class="rating-score">3.8/5</span>
-              </div>
+              </a>
             </div>
 
             <div class="reviews-live-note">
               <span class="livedot" aria-hidden="true"></span>
-              <span>Every review here is real &mdash; new ones added as they come in</span>
+              <span>Every review here is real - new ones added as they come in</span>
             </div>
           </div>
         </div>
@@ -493,100 +506,98 @@
           <div class="reviews-track row1">
             <article class="rcard">
               <div class="rcard-head">
-                <span class="rcard-avatar avatar-lime">RK</span>
+                <span class="rcard-avatar avatar-lime">A</span>
                 <div>
-                  <p class="rcard-name">R. Kapoor</p>
-                  <p class="rcard-role">Freelance designer</p>
+                  <p class="rcard-name">Athulya</p>
+                  <p class="rcard-role">Web Developer</p>
                 </div>
               </div>
-              <p class="rcard-text">Converted a batch of product photos in under a minute. No sign-up, no nonsense.</p>
+              <p class="rcard-text">Experience the ultimate conversion tool for effortlessly transforming files.</p>
               <span class="rcard-stars" aria-label="5 out of 5 stars">&#9733;&#9733;&#9733;&#9733;&#9733;</span>
             </article>
 
             <article class="rcard">
               <div class="rcard-head">
-                <span class="rcard-avatar avatar-indigo">SM</span>
+                <span class="rcard-avatar avatar-indigo">AB</span>
                 <div>
-                  <p class="rcard-name">S. Martins</p>
-                  <p class="rcard-role">Front-end dev</p>
+                  <p class="rcard-name">Achiliya Babu</p>
+                  <p class="rcard-role">Staff Nurse</p>
                 </div>
               </div>
-              <p class="rcard-text">Finally a converter that doesn't wreck image quality or plaster a watermark on it.
-              </p>
+              <p class="rcard-text">It was amazing tool, highly recommended.</p>
               <span class="rcard-stars" aria-label="5 out of 5 stars">&#9733;&#9733;&#9733;&#9733;&#9733;</span>
             </article>
 
             <article class="rcard">
               <div class="rcard-head">
-                <span class="rcard-avatar avatar-olive">JT</span>
+                <span class="rcard-avatar avatar-olive">DR</span>
                 <div>
-                  <p class="rcard-name">J. Tan</p>
-                  <p class="rcard-role">Blogger</p>
+                  <p class="rcard-name">Dhanesh Raghav</p>
+                  <p class="rcard-role">Web Apps Developer · Founder at Aiofoct &amp; blumiieo</p>
                 </div>
               </div>
-              <p class="rcard-text">The blog posts alone saved me an afternoon of guessing which format to use.</p>
+              <p class="rcard-text">It is a nice tool for online conversion.</p>
               <span class="rcard-stars" aria-label="5 out of 5 stars">&#9733;&#9733;&#9733;&#9733;&#9733;</span>
             </article>
 
             <article class="rcard">
               <div class="rcard-head">
-                <span class="rcard-avatar avatar-soft-lime">AO</span>
+                <span class="rcard-avatar avatar-soft-lime">PV</span>
                 <div>
-                  <p class="rcard-name">A. Oduya</p>
-                  <p class="rcard-role">Small business owner</p>
+                  <p class="rcard-name">Prayag Tv</p>
+                  <p class="rcard-role">Graphic Designer</p>
                 </div>
               </div>
-              <p class="rcard-text">Batch-converted 40 product shots for our store listing in one go. Painless.</p>
+              <p class="rcard-text">Amazing JPG to WebP conversion tool – lightning-fast and high quality.</p>
               <span class="rcard-stars" aria-label="5 out of 5 stars">&#9733;&#9733;&#9733;&#9733;&#9733;</span>
             </article>
 
             <!-- Seamless Loop Duplicate Set -->
             <article class="rcard" aria-hidden="true">
               <div class="rcard-head">
-                <span class="rcard-avatar avatar-lime">RK</span>
+                <span class="rcard-avatar avatar-lime">A</span>
                 <div>
-                  <p class="rcard-name">R. Kapoor</p>
-                  <p class="rcard-role">Freelance designer</p>
+                  <p class="rcard-name">Athulya</p>
+                  <p class="rcard-role">Web Developer</p>
                 </div>
               </div>
-              <p class="rcard-text">Converted a batch of product photos in under a minute. No sign-up, no nonsense.</p>
+              <p class="rcard-text">Experience the ultimate conversion tool for effortlessly transforming files.</p>
               <span class="rcard-stars">&#9733;&#9733;&#9733;&#9733;&#9733;</span>
             </article>
 
             <article class="rcard" aria-hidden="true">
               <div class="rcard-head">
-                <span class="rcard-avatar avatar-indigo">SM</span>
+                <span class="rcard-avatar avatar-indigo">AB</span>
                 <div>
-                  <p class="rcard-name">S. Martins</p>
-                  <p class="rcard-role">Front-end dev</p>
+                  <p class="rcard-name">Achiliya Babu</p>
+                  <p class="rcard-role">Staff Nurse</p>
                 </div>
               </div>
-              <p class="rcard-text">Finally a converter that doesn't wreck image quality or plaster a watermark on it.
-              </p>
+              <p class="rcard-text">It was amazing tool, highly recommended.</p>
               <span class="rcard-stars">&#9733;&#9733;&#9733;&#9733;&#9733;</span>
             </article>
 
             <article class="rcard" aria-hidden="true">
               <div class="rcard-head">
-                <span class="rcard-avatar avatar-olive">JT</span>
+                <span class="rcard-avatar avatar-olive">DR</span>
                 <div>
-                  <p class="rcard-name">J. Tan</p>
-                  <p class="rcard-role">Blogger</p>
+                  <p class="rcard-name">Dhanesh Raghav</p>
+                  <p class="rcard-role">Web Apps Developer · Founder at Aiofoct &amp; blumiieo</p>
                 </div>
               </div>
-              <p class="rcard-text">The blog posts alone saved me an afternoon of guessing which format to use.</p>
+              <p class="rcard-text">It is a nice tool for online conversion.</p>
               <span class="rcard-stars">&#9733;&#9733;&#9733;&#9733;&#9733;</span>
             </article>
 
             <article class="rcard" aria-hidden="true">
               <div class="rcard-head">
-                <span class="rcard-avatar avatar-soft-lime">AO</span>
+                <span class="rcard-avatar avatar-soft-lime">PV</span>
                 <div>
-                  <p class="rcard-name">A. Oduya</p>
-                  <p class="rcard-role">Small business owner</p>
+                  <p class="rcard-name">Prayag Tv</p>
+                  <p class="rcard-role">Graphic Designer</p>
                 </div>
               </div>
-              <p class="rcard-text">Batch-converted 40 product shots for our store listing in one go. Painless.</p>
+              <p class="rcard-text">Amazing JPG to WebP conversion tool – lightning-fast and high quality.</p>
               <span class="rcard-stars">&#9733;&#9733;&#9733;&#9733;&#9733;</span>
             </article>
           </div>
@@ -595,98 +606,98 @@
           <div class="reviews-track row2">
             <article class="rcard">
               <div class="rcard-head">
-                <span class="rcard-avatar avatar-mid-lime">MP</span>
+                <span class="rcard-avatar avatar-soft-lime">PV</span>
                 <div>
-                  <p class="rcard-name">M. Petrova</p>
-                  <p class="rcard-role">Photographer</p>
+                  <p class="rcard-name">Prayag Tv</p>
+                  <p class="rcard-role">Graphic Designer</p>
                 </div>
               </div>
-              <p class="rcard-text">Kept full transparency after converting, which most tools quietly break.</p>
+              <p class="rcard-text">Amazing JPG to WebP conversion tool – lightning-fast and high quality.</p>
               <span class="rcard-stars" aria-label="5 out of 5 stars">&#9733;&#9733;&#9733;&#9733;&#9733;</span>
             </article>
 
             <article class="rcard">
               <div class="rcard-head">
-                <span class="rcard-avatar avatar-lime">DH</span>
+                <span class="rcard-avatar avatar-olive">DR</span>
                 <div>
-                  <p class="rcard-name">D. Huang</p>
-                  <p class="rcard-role">Marketing lead</p>
+                  <p class="rcard-name">Dhanesh Raghav</p>
+                  <p class="rcard-role">Web Apps Developer · Founder at Aiofoct &amp; blumiieo</p>
                 </div>
               </div>
-              <p class="rcard-text">Fast enough that I use it mid-meeting without anyone noticing I left the call.</p>
+              <p class="rcard-text">It is a nice tool for online conversion.</p>
               <span class="rcard-stars" aria-label="5 out of 5 stars">&#9733;&#9733;&#9733;&#9733;&#9733;</span>
             </article>
 
             <article class="rcard">
               <div class="rcard-head">
-                <span class="rcard-avatar avatar-indigo">LN</span>
+                <span class="rcard-avatar avatar-indigo">AB</span>
                 <div>
-                  <p class="rcard-name">L. Novak</p>
-                  <p class="rcard-role">Indie hacker</p>
+                  <p class="rcard-name">Achiliya Babu</p>
+                  <p class="rcard-role">Staff Nurse</p>
                 </div>
               </div>
-              <p class="rcard-text">The 30-minute auto-delete policy is the reason I trust it with client files.</p>
+              <p class="rcard-text">It was amazing tool, highly recommended.</p>
               <span class="rcard-stars" aria-label="5 out of 5 stars">&#9733;&#9733;&#9733;&#9733;&#9733;</span>
             </article>
 
             <article class="rcard">
               <div class="rcard-head">
-                <span class="rcard-avatar avatar-olive">FB</span>
+                <span class="rcard-avatar avatar-lime">A</span>
                 <div>
-                  <p class="rcard-name">F. Bakr</p>
-                  <p class="rcard-role">Student</p>
+                  <p class="rcard-name">Athulya</p>
+                  <p class="rcard-role">Web Developer</p>
                 </div>
               </div>
-              <p class="rcard-text">Genuinely didn't expect a free tool to look and feel this polished.</p>
+              <p class="rcard-text">Experience the ultimate conversion tool for effortlessly transforming files.</p>
               <span class="rcard-stars" aria-label="5 out of 5 stars">&#9733;&#9733;&#9733;&#9733;&#9733;</span>
             </article>
 
-            <!-- Seamless Loop Duplicate Set (Balanced 4-card set for exact -50% loop math) -->
+            <!-- Seamless Loop Duplicate Set -->
             <article class="rcard" aria-hidden="true">
               <div class="rcard-head">
-                <span class="rcard-avatar avatar-mid-lime">MP</span>
+                <span class="rcard-avatar avatar-soft-lime">PV</span>
                 <div>
-                  <p class="rcard-name">M. Petrova</p>
-                  <p class="rcard-role">Photographer</p>
+                  <p class="rcard-name">Prayag Tv</p>
+                  <p class="rcard-role">Graphic Designer</p>
                 </div>
               </div>
-              <p class="rcard-text">Kept full transparency after converting, which most tools quietly break.</p>
+              <p class="rcard-text">Amazing JPG to WebP conversion tool – lightning-fast and high quality.</p>
               <span class="rcard-stars">&#9733;&#9733;&#9733;&#9733;&#9733;</span>
             </article>
 
             <article class="rcard" aria-hidden="true">
               <div class="rcard-head">
-                <span class="rcard-avatar avatar-lime">DH</span>
+                <span class="rcard-avatar avatar-olive">DR</span>
                 <div>
-                  <p class="rcard-name">D. Huang</p>
-                  <p class="rcard-role">Marketing lead</p>
+                  <p class="rcard-name">Dhanesh Raghav</p>
+                  <p class="rcard-role">Web Apps Developer · Founder at Aiofoct &amp; blumiieo</p>
                 </div>
               </div>
-              <p class="rcard-text">Fast enough that I use it mid-meeting without anyone noticing I left the call.</p>
+              <p class="rcard-text">It is a nice tool for online conversion.</p>
               <span class="rcard-stars">&#9733;&#9733;&#9733;&#9733;&#9733;</span>
             </article>
 
             <article class="rcard" aria-hidden="true">
               <div class="rcard-head">
-                <span class="rcard-avatar avatar-indigo">LN</span>
+                <span class="rcard-avatar avatar-indigo">AB</span>
                 <div>
-                  <p class="rcard-name">L. Novak</p>
-                  <p class="rcard-role">Indie hacker</p>
+                  <p class="rcard-name">Achiliya Babu</p>
+                  <p class="rcard-role">Staff Nurse</p>
                 </div>
               </div>
-              <p class="rcard-text">The 30-minute auto-delete policy is the reason I trust it with client files.</p>
+              <p class="rcard-text">It was amazing tool, highly recommended.</p>
               <span class="rcard-stars">&#9733;&#9733;&#9733;&#9733;&#9733;</span>
             </article>
 
             <article class="rcard" aria-hidden="true">
               <div class="rcard-head">
-                <span class="rcard-avatar avatar-olive">FB</span>
+                <span class="rcard-avatar avatar-lime">A</span>
                 <div>
-                  <p class="rcard-name">F. Bakr</p>
-                  <p class="rcard-role">Student</p>
+                  <p class="rcard-name">Athulya</p>
+                  <p class="rcard-role">Web Developer</p>
                 </div>
               </div>
-              <p class="rcard-text">Genuinely didn't expect a free tool to look and feel this polished.</p>
+              <p class="rcard-text">Experience the ultimate conversion tool for effortlessly transforming files.</p>
               <span class="rcard-stars">&#9733;&#9733;&#9733;&#9733;&#9733;</span>
             </article>
           </div>
@@ -734,7 +745,9 @@
                   </button>
                   <div class="faq-answer">
                     <div class="faq-answer-inner">
-                      <p>No. Files are processed and automatically removed from our servers within 30 minutes.</p>
+                      <p>No. Unlike cloud converters that upload your images to a remote server, Aiofoct processes
+                        everything locally inside your browser tab using client-side web languages. Once you close or
+                        refresh the page, the temporary session data is cleared from your device's memory.</p>
                     </div>
                   </div>
                 </div>
@@ -783,8 +796,8 @@
                   </button>
                   <div class="faq-answer">
                     <div class="faq-answer-inner">
-                      <p>Yes, most tools support batch uploads, so you can drop in multiple files and convert them
-                        together.</p>
+                      <p>Yes, most tools support batch processing - you can drop in up to 25 files at a time and convert
+                        them all together.</p>
                     </div>
                   </div>
                 </div>
@@ -830,21 +843,24 @@
                     <span>100% Client-Side · Zero Uploads</span>
                   </div>
 
-                  <h3 class="footer-mission-title">Fast, private file utilities.</h3>
+                  <h3 class="footer-mission-title">Fast, private browser tools.</h3>
                   <p class="footer-brand-text">
-                    A free toolbox for everyday file conversions, built to be fast, private and useful, one tool at a
-                    time.
+                    Free browser-based tools for everyday file conversions and workflows-built to run locally, stay
+                    private, and grow one tool at a time.
                   </p>
 
                   <p class="footer-share-label">Like it? Share it.</p>
                   <div class="footer-share-row">
-                    <a href="#" class="footer-icon-btn" aria-label="Share on Facebook">
+                    <a href="https://www.facebook.com/sharer/sharer.php?u=https%3A%2F%2Faiofoct.com%2F" target="_blank"
+                      rel="noopener noreferrer" class="footer-icon-btn" aria-label="Share on Facebook">
                       <i class="fa-brands fa-facebook-f"></i>
                     </a>
-                    <a href="#" class="footer-icon-btn" aria-label="Share on X">
+                    <a href="https://twitter.com/intent/tweet?url=https%3A%2F%2Faiofoct.com%2F&text=Aiofoct%20%E2%80%93%20Fast%2C%20private%20browser%20tools"
+                      target="_blank" rel="noopener noreferrer" class="footer-icon-btn" aria-label="Share on X">
                       <i class="fa-brands fa-x-twitter"></i>
                     </a>
-                    <a href="#" class="footer-icon-btn" aria-label="Share on WhatsApp">
+                    <a href="https://api.whatsapp.com/send?text=Aiofoct%20%E2%80%93%20Fast%2C%20private%20browser%20tools%20https%3A%2F%2Faiofoct.com%2F"
+                      target="_blank" rel="noopener noreferrer" class="footer-icon-btn" aria-label="Share on WhatsApp">
                       <i class="fa-brands fa-whatsapp"></i>
                     </a>
                     <button type="button" class="footer-icon-btn" id="copySiteLinkBtn" aria-label="Copy link">
@@ -860,12 +876,12 @@
                   <h3 class="footer-col-title">Tools</h3>
                   <span class="footer-col-underline" aria-hidden="true"></span>
                   <ul class="footer-link-list">
-                    <li><a href="#jpg-to-png">JPG to PNG</a></li>
-                    <li><a href="#png-to-jpg">PNG to JPG</a></li>
-                    <li><a href="#jpg-to-webp">JPG to WebP</a></li>
-                    <li><a href="#webp-to-jpg">WebP to JPG</a></li>
-                    <li><a href="#png-to-webp">PNG to WebP</a></li>
-                    <li><a href="#webp-to-png">WebP to PNG</a></li>
+                    <li><a href="jpg-to-png.html">JPG to PNG</a></li>
+                    <li><a href="png-to-jpg.html">PNG to JPG</a></li>
+                    <li><a href="jpg-to-webp.html">JPG to WebP</a></li>
+                    <li><a href="webp-to-jpg.html">WebP to JPG</a></li>
+                    <li><a href="png-to-webp.html">PNG to WebP</a></li>
+                    <li><a href="webp-to-png.html">WebP to PNG</a></li>
                   </ul>
                 </div>
               </div>
@@ -876,11 +892,11 @@
                   <h3 class="footer-col-title">Useful Links</h3>
                   <span class="footer-col-underline" aria-hidden="true"></span>
                   <ul class="footer-link-list">
-                    <li><a href="#about">About Us</a></li>
-                    <li><a href="#blog">Blog</a></li>
-                    <li><a href="#contact">Contact Us</a></li>
-                    <li><a href="#privacy">Privacy &amp; Policy</a></li>
-                    <li><a href="#terms">Terms &amp; Conditions</a></li>
+                    <li><a href="about.html">About Us</a></li>
+                    <li><a href="#">Blog</a></li>
+                    <li><a href="contact.html">Contact Us</a></li>
+                    <li><a href="privacy-and-policy.html">Privacy &amp; Policy</a></li>
+                    <li><a href="terms-and-conditions.html">Terms &amp; Conditions</a></li>
                   </ul>
                 </div>
               </div>
@@ -918,7 +934,7 @@
             <div class="footer-giant-wordmark">
               <span class="giant-text">Aiofoct</span>
               <span class="giant-mark-stack">
-                <svg class="giant-arrows" viewBox="0 0 36 28" fill="none" xmlns="http://www.w3.org/2000/svg">
+                <!-- <svg class="giant-arrows" viewBox="0 0 36 28" fill="none" xmlns="http://www.w3.org/2000/svg">
                   <path d="M10 3L4 9L10 15" stroke="currentColor" stroke-width="3.2" stroke-linecap="round"
                     stroke-linejoin="round" />
                   <path d="M5 9H28C30.2 9 32 10.8 32 13V14" stroke="currentColor" stroke-width="3.2"
@@ -927,7 +943,8 @@
                     stroke-linejoin="round" />
                   <path d="M31 19H8C5.8 19 4 17.2 4 15V14" stroke="currentColor" stroke-width="3.2"
                     stroke-linecap="round" />
-                </svg>
+                </svg> -->
+                <img class="giant-arrows" src="assets/images/logo/logo-icon.png" alt="">
                 <span class="giant-dot"></span>
               </span>
             </div>
@@ -939,8 +956,8 @@
           <div class="container">
             <div class="footer-bottom-inner">
               <p class="footer-copyright">
-                Aiofoct &copy; 2026, All Rights Reserved. Developed by <a href="#blumiieo"
-                  class="footer-dev-link">blumiieo</a>
+                Aiofoct &copy; 2026, All Rights Reserved. Developed by <a href="https://www.instagram.com/blumiieo/"
+                  target="_blank" rel="noopener noreferrer" class="footer-dev-link">blumiieo</a>
               </p>
 
               <ul class="footer-bottom-links">
@@ -966,7 +983,7 @@
       <div class="search-input-wrapper">
         <i class="fa-solid fa-magnifying-glass"></i>
         <input type="text" class="search-input-field" id="searchInput"
-          placeholder="Search converters, compression tools, guides..." autocomplete="off" />
+          placeholder="Search..." autocomplete="off" />
         <button type="button" class="search-close-key" id="closeSearchBtn">ESC</button>
       </div>
 
@@ -1037,8 +1054,8 @@
         </div>
       </li>
 
-      <li><a href="#blog" class="mobile-nav-link close-drawer-item">Blog</a></li>
-      <li><a href="#about" class="mobile-nav-link close-drawer-item">About</a></li>
+      <li><a href="#blog" class="mobile-nav-link close-drawer-item">About</a></li>
+      <li><a href="#about" class="mobile-nav-link close-drawer-item">Blog</a></li>
       <li><a href="#contact" class="mobile-nav-link close-drawer-item">Contact</a></li>
     </ul>
 
