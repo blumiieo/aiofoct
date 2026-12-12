@@ -119,9 +119,22 @@ button {
 }
 
 /* Tablet & Mobile (under 640px) */
+
+@media (max-width: 375px) {
+  .brand-logo-img {
+    height: 15px;
+  }
+}
+
+@media (max-width: 575.98px) {
+  .brand-logo-img {
+    height: 17px;
+  }
+}
+
 @media (max-width: 640px) {
   .brand-logo-img {
-    height: 14px;
+    height: 16px;
   }
 }
 
