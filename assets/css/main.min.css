@@ -1632,15 +1632,47 @@ button {
 .btn-browse-pill {
   font-size: 13px;
 }
+    .search-close-key {
+    font-size: 8px;
+    padding: 2px 8px;
+
+}
+.search-input-wrapper i {
+    font-size: 12px;
+}
+.search-results-panel {
+    padding: 8px;
+}
 }
 
-@media (max-width: 360px) {
+@media (max-width: 370px) {
   .brand-logo {
     font-size: 1.25rem;
   }
 
+      .search-modal-footer span {
+        font-size: 6px;
+    }
+
   .search-result-item span {
   font-size: 5px !important;
+}
+    .search-input-field {
+        font-size: 8px;
+    }
+    .search-item-left strong {
+        font-size: 7px !important;
+    }
+    .search-close-key {
+    font-size: 7px;
+    padding: 2px 8px;
+
+}
+.search-input-wrapper i {
+    font-size: 10px;
+}
+.search-results-panel {
+    padding: 0px;
 }
 
   .hero-title {
