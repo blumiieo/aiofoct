@@ -88,8 +88,8 @@ button {
   top: 0;
   z-index: 100;
   background: rgba(255, 255, 255, 0.94);
-  backdrop-filter: blur(14px);
-  -webkit-backdrop-filter: blur(14px);
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
   border: none;
   border-bottom: 1px solid rgba(0, 0, 0, 0.07);
   border-radius: 18px 18px 0 0;
@@ -99,15 +99,16 @@ button {
   display: flex;
   align-items: center;
   justify-content: space-between;
-  transition: border-radius 0.25s ease;
-  transform: translateZ(0);
+  transform: translate3d(0, 0, 0);
   -webkit-backface-visibility: hidden;
   backface-visibility: hidden;
+  contain: layout style;
 }
 
-/* .nav-container.is-scrolled {
+.nav-container.is-scrolled {
   border-radius: 0;
-} */
+  box-shadow: 0 4px 20px -10px rgba(0, 0, 0, 0.08);
+}
 
 .brand-logo {
   display: inline-flex;
@@ -117,7 +118,7 @@ button {
 }
 
 .brand-logo-img {
-  height: 16px; /* Adjust height to match your desired navigation bar proportions */
+  height: 18px; /* Adjust height to match your desired navigation bar proportions */
   width: auto; /* Keeps the aspect ratio locked */
   display: block;
     transform: translateZ(0);
@@ -163,7 +164,7 @@ button {
 
 @media (max-width: 575.98px) {
   .brand-logo-img {
-    height: 17px;
+    height: 20px;
   }
 }
 
