@@ -48,8 +48,9 @@
     <!-- ==== NAVIGATION (Flush top of frame with bottom border)=== -->
     <nav class="nav-container" aria-label="Main Navigation">
       <!-- Logo -->
-      <a href="/" class="brand-logo" aria-label="Aiofoct Home">
-        <img src="assets/images/logo/aiofoct-logo.png" alt="Aiofoct" class="brand-logo-img" />
+      <a href="index.html" class="brand-logo" aria-label="Aiofoct Home">
+        <img src="assets/images/logo/aiofoct-logo.svg" alt="Aiofoct" width="73" height="16" decoding="async"
+          fetchpriority="high" class="brand-logo-img" />
       </a>
 
       <!-- Desktop Nav Items -->
@@ -76,7 +77,7 @@
                   </li>
                   <li class="megamenu-item">
                     <a href="#jpg-to-webp">
-                      <div class="megamenu-icon"><i class="fa-solid fa-file-image"></i></div>
+                      <div class="megamenu-icon"><i class="fa-solid fa-wand-magic-sparkles"></i></div>
                       <div class="megamenu-info">
                         <strong>JPG to WebP</strong>
                         <p>Modern Google-optimized</p>
@@ -85,7 +86,7 @@
                   </li>
                   <li class="megamenu-item">
                     <a href="#webp-to-png">
-                      <div class="megamenu-icon"><i class="fa-solid fa-wand-magic-sparkles"></i></div>
+                      <div class="megamenu-icon"><i class="fa-regular fa-image"></i></div>
                       <div class="megamenu-info">
                         <strong>WebP to PNG</strong>
                         <p>Retain crisp transparency</p>
@@ -97,7 +98,7 @@
 
               <!-- Column 2: Optimization Tools -->
               <div class="megamenu-col">
-                <h4><i class="fa-solid fa-bolt"></i> Optimization</h4>
+                <h4><i class="fa-solid fa-sliders"></i> Optimization</h4>
                 <ul class="megamenu-list">
                   <li class="megamenu-item">
                     <a href="#compress-images">
@@ -165,20 +166,21 @@
             </div>
 
             <div class="megamenu-footer-bar">
-              <span>⚡ 100% Client-Side. No files are ever sent to a server.</span>
-              <a href="#all-tools">Explore all 28+ tools <i class="fa-solid fa-arrow-right"></i></a>
+              <span><i style="margin-right: 6px;" class="fa-solid fa-laptop-code" aria-hidden="true"></i>100%
+                Client-Side. No files are ever sent to a server.</span>
+              <a href="tools.html">Explore all 28+ tools <i class="fa-solid fa-arrow-right"></i></a>
             </div>
           </div>
         </li>
 
         <li class="nav-item">
-          <a href="#blog" class="nav-link">About</a>
+          <a href="about.html" class="nav-link">About</a>
         </li>
         <li class="nav-item">
           <a href="#about" class="nav-link">Blog</a>
         </li>
         <li class="nav-item">
-          <a href="#contact" class="nav-link">Contact</a>
+          <a href="contact.html" class="nav-link">Contact</a>
         </li>
       </ul>
 
@@ -907,21 +909,30 @@
                   <h3 class="footer-col-title">Follow us on</h3>
                   <span class="footer-col-underline" aria-hidden="true"></span>
                   <div class="footer-social-grid">
-                    <a href="#" class="footer-icon-btn" aria-label="Facebook">
+                    <a href="https://www.facebook.com/aiofocthub" target="_blank" class="footer-icon-btn"
+                      aria-label="Facebook">
                       <i class="fa-brands fa-facebook-f"></i>
                     </a>
-                    <a href="#" class="footer-icon-btn" aria-label="X / Twitter">
+                    <a href="https://x.com/aiofocthub" target="_blank" class="footer-icon-btn" aria-label="X / Twitter">
                       <i class="fa-brands fa-x-twitter"></i>
                     </a>
-                    <a href="#" class="footer-icon-btn" aria-label="Instagram">
+                    <a href="https://www.instagram.com/aiofoct14/" target="_blank" class="footer-icon-btn"
+                      aria-label="Instagram">
                       <i class="fa-brands fa-instagram"></i>
                     </a>
-                    <a href="#" class="footer-icon-btn" aria-label="Threads">
+                    <a href="https://www.threads.com/@aiofoct14" target="_blank" class="footer-icon-btn"
+                      aria-label="Threads">
                       <i class="fa-brands fa-threads"></i>
                     </a>
-                    <a href="#" class="footer-icon-btn" aria-label="Medium">
+                    <a href="https://medium.com/@aiofoct" target="_blank" class="footer-icon-btn" aria-label="Medium">
                       <i class="fa-brands fa-medium"></i>
                     </a>
+                    <a href="https://aiofocthub.quora.com/" target="_blank" class="footer-icon-btn" aria-label="Medium">
+                      <i class="fa-brands fa-quora"></i>
+                      <a href="https://www.tumblr.com/aiofocthub" target="_blank" class="footer-icon-btn"
+                        aria-label="Medium">
+                        <i class="fa-brands fa-tumblr"></i>
+                      </a>
                   </div>
                 </div>
               </div>
@@ -961,10 +972,10 @@
               </p>
 
               <ul class="footer-bottom-links">
-                <li><a href="#about">About Us</a></li>
-                <li><a href="#contact">Contact Us</a></li>
-                <li><a href="#privacy">Privacy &amp; Policy</a></li>
-                <li><a href="#terms">Terms &amp; Conditions</a></li>
+                <li><a href="about.html">About Us</a></li>
+                <li><a href="contact.html">Contact Us</a></li>
+                <li><a href="privacy-and-policy.html">Privacy &amp; Policy</a></li>
+                <li><a href="terms-and-conditions.html">Terms &amp; Conditions</a></li>
               </ul>
 
               <button type="button" class="footer-back-to-top" id="backToTopBtn" aria-label="Back to top">
@@ -982,8 +993,7 @@
     <div class="search-modal-dialog">
       <div class="search-input-wrapper">
         <i class="fa-solid fa-magnifying-glass"></i>
-        <input type="text" class="search-input-field" id="searchInput"
-          placeholder="Search..." autocomplete="off" />
+        <input type="text" class="search-input-field" id="searchInput" placeholder="Search..." autocomplete="off" />
         <button type="button" class="search-close-key" id="closeSearchBtn">ESC</button>
       </div>
 
@@ -1003,7 +1013,8 @@
 
   <div class="mobile-drawer" id="mobileDrawer">
     <div class="mobile-drawer-header">
-      <div class="brand-logo">Aiofoct<span>.</span></div>
+      <div class="brand-logo"><img src="assets/images/logo/aiofoct-logo.svg" alt="Aiofoct" class="brand-logo-img" />
+      </div>
       <button type="button" id="closeDrawerBtn" style="font-size: 1.25rem; color: #64748b; padding: 4px;">
         <i class="fa-solid fa-xmark"></i>
       </button>
@@ -1022,12 +1033,26 @@
           <!-- Category 1 -->
           <div class="mobile-category-group">
             <div class="mobile-category-title"><i class="fa-solid fa-arrows-rotate"></i> Converters</div>
-            <a href="#png-to-jpg" class="mobile-tool-item close-drawer-item"><i class="fa-solid fa-image"></i> PNG to
+
+            <a href="jpg-to-png.html" class="mobile-tool-item close-drawer-item"><i class="fa-regular fa-image"></i>JPG
+              to PNG</a>
+
+            <a href="png-to-jpg.html" class="mobile-tool-item close-drawer-item"><i class="fa-solid fa-image"></i>PNG to
               JPG</a>
-            <a href="#jpg-to-webp" class="mobile-tool-item close-drawer-item"><i class="fa-solid fa-file-image"></i> JPG
-              to WebP</a>
-            <a href="#webp-to-png" class="mobile-tool-item close-drawer-item"><i
-                class="fa-solid fa-wand-magic-sparkles"></i> WebP to PNG</a>
+
+            <a href="jpg-to-webp.html" class="mobile-tool-item close-drawer-item"><i
+                class="fa-solid fa-wand-magic-sparkles"></i>JPG to
+              WebP</a>
+
+            <a href="webp-to-jpg.html" class="mobile-tool-item close-drawer-item"><i class="fa-solid fa-image"></i>WebP
+              to JPG</a>
+
+            <a href="png-to-webp.html" class="mobile-tool-item close-drawer-item"><i
+                class="fa-solid fa-wand-magic-sparkles"></i>PNG to
+              WebP</a>
+
+            <a href="webp-to-png.html" class="mobile-tool-item close-drawer-item"><i
+                class="fa-regular fa-image"></i>WebP to PNG</a>
           </div>
 
           <!-- Category 2 -->
@@ -1054,9 +1079,9 @@
         </div>
       </li>
 
-      <li><a href="#blog" class="mobile-nav-link close-drawer-item">About</a></li>
-      <li><a href="#about" class="mobile-nav-link close-drawer-item">Blog</a></li>
-      <li><a href="#contact" class="mobile-nav-link close-drawer-item">Contact</a></li>
+      <li><a href="about.html" class="mobile-nav-link close-drawer-item">About</a></li>
+      <li><a href="#" class="mobile-nav-link close-drawer-item">Blog</a></li>
+      <li><a href="contact.html" class="mobile-nav-link close-drawer-item">Contact</a></li>
     </ul>
 
     <div style="margin-top: auto; padding-top: 18px; display: flex; flex-direction: column; gap: 10px;">
@@ -1065,7 +1090,7 @@
         <i class="fa-solid fa-magnifying-glass"></i>
         <span>Search site...</span>
       </button>
-      <a href="#all-tools" class="btn-browse-pill close-drawer-item"
+      <a href="tools.html" class="btn-browse-pill close-drawer-item"
         style="display: flex; width: 100%; text-align: center;">Browse all tools</a>
     </div>
   </div>
