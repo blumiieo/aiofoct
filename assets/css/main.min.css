@@ -105,9 +105,9 @@ button {
   backface-visibility: hidden;
 }
 
-.nav-container.is-scrolled {
+/* .nav-container.is-scrolled {
   border-radius: 0;
-}
+} */
 
 .brand-logo {
   display: inline-flex;
